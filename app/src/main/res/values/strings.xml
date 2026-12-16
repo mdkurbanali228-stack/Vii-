@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Aura TV</string>
+    <string name="tagline">Cinema Home Launcher</string>
+    <string name="nav_for_you">For you</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_ambient">Ambient</string>
+    <string name="search_hint">Search apps, actions, wallpapers…</string>
+    <string name="your_apps">Your apps</string>
+    <string name="all_apps">All apps</string>
+    <string name="quick_actions">Quick controls</string>
+    <string name="set_default_home">Set default home</string>
+    <string name="system_settings">Settings</string>
+    <string name="wifi_network">Network</string>
+    <string name="display_sound">Display</string>
+    <string name="ambient_mode">Ambient</string>
+    <string name="no_apps_found">No matching apps found</string>
+</resources>
